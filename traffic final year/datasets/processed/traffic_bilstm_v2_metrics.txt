@@ -1,0 +1,12 @@
+TRAFFICSENSE AI - BiLSTM V2
+==================================================
+Rows loaded: 1176
+Rows after feature creation: 760
+Sequences: 376
+Training sequences: 300
+Testing sequences: 76
+Lookback: 12
+MAE: 78563.4609
+RMSE: 169599.2936
+R2: -0.155757
+MAPE: 415.4044
